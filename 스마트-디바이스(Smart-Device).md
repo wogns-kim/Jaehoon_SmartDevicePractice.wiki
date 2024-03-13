@@ -1,3 +1,0 @@
-* 목차
-  * 스마트 디바이스(Smart Device)
-  * Iot
