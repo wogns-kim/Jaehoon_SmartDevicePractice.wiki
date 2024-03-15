@@ -1,6 +1,7 @@
 * 목차
   * 스마트 디바이스(Smart Device)
   * Iot
+  * 메모
 
 # 스마트 디바이스(Smart Device)
 > ## **스마트 디바이스 정의**
