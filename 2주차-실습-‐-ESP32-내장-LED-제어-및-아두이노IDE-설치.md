@@ -44,6 +44,40 @@
 9. 마지막으로 upload를 눌러서 코드를 실행해 줍니다.
 <img width="416" alt="화면 캡처 2024-03-16 231429" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/052956d8-a0ac-4f43-9413-db37d7cfed1a">
 
+# 아두이노 error 해결
+
+원래라면 실행이 되며 esp 내장 보드에서 파란 불빛이 들어와야 하지만...
+<p>저는 exit status2 가 발생하였습니다.</p>
+
+<img width="563" alt="화면 캡처 2024-03-16 231618" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/9c2b83d3-489c-4d41-af0d-c128ee05c8a2">
+
+<p>영어 문서도 읽어 보고 많은 방법이 있었지만</p> 
+저는 EN과 BOOT 버튼을 이용하여 강제로 부트로더를 열고 업로드 하는 방식을 활용했습니다.
+
+![다운로드](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/5efc6161-8049-4796-9385-1835c914aafb)
+
+# ESP32-내장LED 실습
+
+> 저는 인터넷에 나와있는 방법과 다르게 저만의 방법으로 error를 해결하였습니다.   
+esp보드에 있는 BOOT 버튼을 누른 상태로 upload 버튼을 클릭 후 <p> waiting for download 다운로드 문구가 터미널에 작성이 되는데,   
+이 상태에서 esp 보드에 있는 EN버튼을 클릭 해주면 적상 작동되는 모습을 확인하실수 있습니다</p>   
+**단!! 업로드가 완료 될때까지 절대로 BOOT 버튼을 떼지 마시고 계속 누른 상태를 유지해야 합니다.**
+
+<img width="416" alt="화면 캡처 2024-03-16 231429" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/b56200d8-502d-434f-a42b-65adab353197">
+
+마지막 결과 입니다.   
+
+
+
+https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/1160e719-119a-4dfa-9a77-59cd494fa65c
+
+>  # 리뷰
+아두이노를 처음 접하여 error가 발생하는 것이 조금 당황했지만,   
+
+끝까지 공부하여 error를 해결했다는 점이 굉장히 뿌듯했다.   
+
+또한 나의 코드값이 기계를 통해 직접 실물로 볼 수 있다는 점이 아두이노의 매력인 것 같다
+
 
 
 
