@@ -1,3 +1,3 @@
-[1주차 ‐ 스마트 디바이스(Smart Device)](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/1%EC%A3%BC%EC%B0%A8-%E2%80%90-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4(Smart-Device))
+* [1주차 ‐ 스마트 디바이스(Smart Device)](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/1%EC%A3%BC%EC%B0%A8-%E2%80%90-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4(Smart-Device))
 
-[2주차 실습 ‐ ESP32 내장 LED 제어 및 아두이노IDE 설치](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5-%E2%80%90-ESP32-%EB%82%B4%EC%9E%A5-LED-%EC%A0%9C%EC%96%B4-%EB%B0%8F-%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8IDE-%EC%84%A4%EC%B9%98)
+* [2주차 실습 ‐ ESP32 내장 LED 제어 및 아두이노IDE 설치](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5-%E2%80%90-ESP32-%EB%82%B4%EC%9E%A5-LED-%EC%A0%9C%EC%96%B4-%EB%B0%8F-%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8IDE-%EC%84%A4%EC%B9%98)
