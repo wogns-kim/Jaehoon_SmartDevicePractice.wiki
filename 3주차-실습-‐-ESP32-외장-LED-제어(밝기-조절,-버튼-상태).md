@@ -5,6 +5,20 @@
   * 리뷰
 
 # ESP32 Board 외장 Led제어
+[ESP32 Devkit은 34, 35, 36, 39 제외한 모든 핀을 디지털 출력으로 사용할 수 있습니다.]
+
+## ESP32에서 디지털 출력을 사용하여 LED를 켜고 끄는 예제를 실행해 봅시다.
+
+<p>
+<img width="361" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/8b3eac3a-d7d8-4982-a87f-7371b3dff293">
+</p>
+<p>
+LED 모듈과 점퍼 케이블로 ESP32 , ESP32 확장 실드를 연결해 줍니다.   
+
+(-, +, S -> 사진과 다르게 S, V, G 로 적혀 있을 수 있습니다.)
+</p>
+<img width="640" alt="스크린샷 2024-03-22 오후 10 53 56" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/16eea8ad-34d0-4db5-be69-3dc776da9b4a">
+
 
 
 # 리뷰
