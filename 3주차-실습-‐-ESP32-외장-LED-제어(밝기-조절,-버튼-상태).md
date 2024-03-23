@@ -1,5 +1,6 @@
 * 목차
   * ESP32 Board 외장 Led제어
+    * LED 제어
     * 밝기 조절
     * 버튼 상태
   * 리뷰
@@ -25,5 +26,22 @@ LED 모듈과 점퍼 케이블로 ESP32 , ESP32 확장 실드를 연결해 줍�
 https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/eda6422e-48c2-4da1-9f9c-6df85dcf8c19
 
 ## ESP32에서 디지털 출력을 사용하여 LED의 밝기를 조절하는 예제를 실행해 봅시다.
+
+<p>
+<img width="640" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/f54d606c-0abf-456b-8999-38d7f312dfd2">
+</p>
+
+https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/4c497b1c-1472-42e7-994b-430713505e67
+
+## ESP32에서 디지털 출력과 버튼을 사용하여 LED를 켜고 끄는 예제를 실행해 봅시다.
+<p>
+<img width="486" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/e67834f5-2172-49cd-9244-39f9c611727a"></p>
+
+<p>
+<img width="741" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/abd08618-a0de-46c7-a2ad-3ba405be29fe">
+</p>
+
+https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/0f1385df-0510-4ee2-841e-7788ab3cd358
+
 
 # 리뷰
