@@ -43,5 +43,11 @@ https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/4c497b1
 
 https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/0f1385df-0510-4ee2-841e-7788ab3cd358
 
+## 메모
+### GND
+* 접지(GROUND)라고 한다.   
+일종의 전기의 기준점이라고 생각하면 된다.
+PCB에서의 GND의 역할은 '공통 접지'라고 합니다. 서로 연결되는 신호의 기준점을 일치시킴으로써 정확한 신호를 주고받기 위하여 사용하는 것이다.
+
 
 # 리뷰
