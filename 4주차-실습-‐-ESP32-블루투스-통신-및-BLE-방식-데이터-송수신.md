@@ -15,9 +15,27 @@
 (samsung, Bluetooth) 
 # ESP32실습
 ### ESP32 Board 블루투스 실습(클래식 방식 데이터 송수신)   
-스마트폰과 연결
-<img width="880" alt="화면 캡처 2024-04-01 005833" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/2a0349a8-c4bc-41f1-be49-4e1d2b2c4fc4">
-<p>먼저 코드를 입력해 준 후</p>
+스마트폰과 연결   
+
+<img width="880" alt="화면 캡처 2024-04-01 005833" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/2a0349a8-c4bc-41f1-be49-4e1d2b2c4fc4">   
+
+먼저 코드를 입력해 준 후
+
+<img width="237" alt="bluetooth" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/3495061a-a486-4fbb-b7fc-eb21e357b111">  
+ 
+   > 위 실습은 안드로이드 핸드폰 기준으로 실습을 진행하는점 알려드립니다.   
+
+playstore를 통하여 serial bluetooth terminal를 설치해줍니다   
+
+![Screenshot_20240330-235843_Settings](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/6d6477af-f870-4568-a102-5e6a30353a73)
+
+ 
+설치 후 블루투스에 들어가 esp32보드를 확인해줍니다.   
+
+![Screenshot_20240331-001516_nRF Connect](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/549b14ff-3953-4310-840d-6a52a1167df0)
+
+
+어플에 들어가
 
 # 무선통신
 **무선통신**이란 전자기파를 이용한 통신 방법과 사람의 가청주파수를 넘는 초음파 영역을 이용한 통신 방법으로,    
