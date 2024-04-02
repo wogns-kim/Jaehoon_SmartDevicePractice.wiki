@@ -27,15 +27,25 @@
 
 playstore를 통하여 serial bluetooth terminal를 설치해줍니다   
 
-![Screenshot_20240330-235843_Settings](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/6d6477af-f870-4568-a102-5e6a30353a73)
+<img width="390" alt="스크린샷 2024-04-02 오후 3 05 29" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/1d56b4cc-71d4-4356-899b-23ac06687b86">
+
 
  
 설치 후 블루투스에 들어가 esp32보드를 확인해줍니다.   
+<img width="442" alt="스크린샷 2024-04-02 오후 3 15 16" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/0cc18d3b-7203-44d9-b557-46702a4883d6">
 
-![Screenshot_20240331-001516_nRF Connect](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/549b14ff-3953-4310-840d-6a52a1167df0)
+<img width="412" alt="스크린샷 2024-04-02 오후 3 11 31" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/b97e3253-a69e-42c1-a942-0cc59b9de668">
 
 
-어플에 들어가
+어플에 들어가 확인해 보시면 수신이 되시는 것을 확인하실 수 있습니다.  
+ESP32 -> 스마트폰 또는.  
+스마트폰 -> ESP32 채팅을 할 수 있다는 점을 확인하실 수 있습니다.   
+
+> 간혹 시리얼 모니터에서 글씨가 Error 나시는 분들은.  
+> > 115200 baud로 바꾸신다면 Error가 해결되며 잘 나오는 것을 확인하실수 있습니다.
+<img width="568" alt="스크린샷 2024-04-02 오후 3 17 35" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/bcfa2e4e-37cd-4f98-bb95-14699b6f31e0">
+<img width="568" alt="스크린샷 2024-04-02 오후 3 20 23" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/973a306f-a1a3-45b5-b309-4e67519db259">
+
 
 # 무선통신
 **무선통신**이란 전자기파를 이용한 통신 방법과 사람의 가청주파수를 넘는 초음파 영역을 이용한 통신 방법으로,    
