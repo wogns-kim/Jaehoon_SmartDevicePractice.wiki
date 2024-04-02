@@ -46,6 +46,15 @@ ESP32 -> 스마트폰 또는.
 <img width="568" alt="스크린샷 2024-04-02 오후 3 17 35" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/bcfa2e4e-37cd-4f98-bb95-14699b6f31e0">
 <img width="568" alt="스크린샷 2024-04-02 오후 3 20 23" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/973a306f-a1a3-45b5-b309-4e67519db259">
 
+### BLE 방식 데이터 송수신
+<img width="568" alt="스크린샷 2024-04-02 오후 3 23 58" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/8a77dfb8-cb7f-4927-ba9e-35757ff08423">
+<img width="568" alt="스크린샷 2024-04-02 오후 3 24 09" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/17e2ed16-4c48-4234-951a-932d05d0af5f">
+<p>코드를 작성해 준 후 결과값을 확인하면</p>
+
+
+
+https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/c4755571-d45e-4411-9305-005c472db311
+
 
 # 무선통신
 **무선통신**이란 전자기파를 이용한 통신 방법과 사람의 가청주파수를 넘는 초음파 영역을 이용한 통신 방법으로,    
