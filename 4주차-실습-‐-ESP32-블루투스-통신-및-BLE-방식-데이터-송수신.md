@@ -55,6 +55,33 @@ ESP32 -> 스마트폰 또는.
 
 https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/c4755571-d45e-4411-9305-005c472db311
 
+### BLE통신을 이용한 RGB제어 하기
+<img width="627" alt="스크린샷 2024-04-02 오후 3 45 06" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/b41b2e38-44fa-44cb-bb82-54fc98bc0b0c">
+
+<img width="627" alt="스크린샷 2024-04-02 오후 3 45 20" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/376b4208-9e94-4b68-949e-3e5b2e81bf7e">
+<img width="627" alt="스크린샷 2024-04-02 오후 3 46 35" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/2775974d-bbbf-4a00-a78e-851a8e2f2d10">
+
+
+<p>코드를 작성해 준 후</p>
+
+<img width="253" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/44dd53d0-cd68-40d3-9803-e42cbc9a68f2">.  
+
+
+nRF Connect for Mobile 를 다운로드 해줍니다.   
+
+<img width="253" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/3cece6f2-73cd-4d5a-af57-d354afa916f9">.  
+
+잘 연결이 되어있다면 Unknown Service를 연결해줍니다.
+
+<img width="253" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/aa0d7a9b-095e-46ec-a89d-df425e0b032f">.  
+
+TEXT(UTF-8)을 클릭해 주시고.  
+
+<img width="253" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/73961ca4-9b0d-4773-b4e9-d36d61be6942">.  
+
+write value 값을 255,0,0으로 맞춰주신다면.  
+<img width="253" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/198a0f56-4bce-4695-aada-0af7a286d5a9">.  
+빨간색으로 색깔이 변화는 결과 값을 확인하실수 있습니다.
 
 # 무선통신
 **무선통신**이란 전자기파를 이용한 통신 방법과 사람의 가청주파수를 넘는 초음파 영역을 이용한 통신 방법으로,    
