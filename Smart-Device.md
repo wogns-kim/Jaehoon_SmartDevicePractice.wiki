@@ -3,3 +3,7 @@
 * [2주차 실습 ‐ ESP32 내장 LED 제어 및 아두이노IDE 설치](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5-%E2%80%90-ESP32-%EB%82%B4%EC%9E%A5-LED-%EC%A0%9C%EC%96%B4-%EB%B0%8F-%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8IDE-%EC%84%A4%EC%B9%98)   
 
 * [3주차 실습 ‐ ESP32 외장 LED 제어(밝기 조절, 버튼 상태)](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5-%E2%80%90-ESP32-%EC%99%B8%EC%9E%A5-LED-%EC%A0%9C%EC%96%B4(%EB%B0%9D%EA%B8%B0-%EC%A1%B0%EC%A0%88,-%EB%B2%84%ED%8A%BC-%EC%83%81%ED%83%9C))
+
+* [4주차 실습 ‐ ESP32 블루투스 통신 및 BLE 방식 데이터 송수신](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/4주차-실습-%E2%80%90-ESP32-블루투스-통신-및-BLE-방식-데이터-송수신)
+
+* [5주차 실습 ‐ ESP32 간단한 웹 서버 및 웹에 대해서](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/5주차-실습-%E2%80%90-ESP32-간단한-웹-서버-및-웹에-대해서)
