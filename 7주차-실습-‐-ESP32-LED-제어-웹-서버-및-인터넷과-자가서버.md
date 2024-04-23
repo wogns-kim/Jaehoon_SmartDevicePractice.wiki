@@ -61,7 +61,7 @@ https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/58f7162
 
 
 # 인터넷과 자가 서버   
-* 공유기   
+## 공유기   
  
  공유기는 여러 장치가 하나의 인터넷 연결을 공유할 수 있도록 하는 장치입니다. 무선 및 유선 연결을 지원하며, 보안 기능과 트래픽 관리 역할도 합니다.   
  최적의 성능을 위해 위치와 보안 설정이 중요합니다.   
@@ -71,7 +71,7 @@ https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/58f7162
  제공합니다. 포트포워딩, NAT, 보안 설정 같은 기능을 통해 내부 네트워크를 관리하고 외부 인터넷과 통신합니다.
  
 
-* 포트포워딩   
+##  포트포워딩   
 ![image](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/aabfb824-d800-425c-a027-45d6a1627867)
 
 외부에서 들어올 수 있도록 개인 네트워크에 있는 라우터(인터넷 공유기) 또는 방화벽에 포트를 엽니 다. 포트 매핑이라고도 하는 것은 외부에 접근 가능 한 포트를 연 다음 내부 포트로 들어오는 요청을 적절한 서버/장치로 최적의 경로를 선택하도록 구성됩니다. 
@@ -81,7 +81,7 @@ https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/58f7162
 > > > [출처] [포트 포워딩(Port Forwarding) 란?](https://blog.naver.com/whiteyeti/222698658447)|작성자 [whiteyeti](https://blog.naver.com/whiteyeti)
 
 
-* 사설ip, 공인ip   
+ ## 사설ip, 공인ip   
 ![IP2](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/6d22dcdf-ea8a-49d6-b9c8-8133e61f883a)
 
 
