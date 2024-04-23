@@ -40,8 +40,25 @@ https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/58f7162
 <img width="500" alt="KakaoTalk_20240423_204211932_08" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/7d4cc745-fbe7-46f3-bb4b-41e34994f68f">
 
 결과는 전과 다르게 아래처럼 출력되는 것을 확인할 수 있습니다.   
+<img width="275" alt="KakaoTalk_20240423_204211932_06" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/151b646c-5124-494e-afff-4efeabb1c825">   
 
-<img width="275" alt="KakaoTalk_20240423_204211932_06" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/151b646c-5124-494e-afff-4efeabb1c825">
+* DH11 온습도 제어하기
+
+<img width="416" alt="회로도" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/6ac3d579-7119-4370-9467-0b4f8618a85d">\
+
+먼저 DHT라이브러리를 설치해 줍니다
+
+<img width="160" alt="3-1" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/2250c1b1-336c-453d-bbe2-95bf37e27701">
+
+코드를 입력해준 후
+
+<img width="415" alt="3-2" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/b2186ebb-19ad-4c84-b7e1-941a2bb7e8b1">
+
+결과값을 확인하면 아래와 같은 결과가 나타납니다.
+   
+<img width="183" alt="캡처" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/a855bb6b-bd91-4b2b-9380-84d5b79f55ae">
+
+
 
 # 인터넷과 자가 서버   
 * 공유기 
