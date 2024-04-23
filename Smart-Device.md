@@ -7,3 +7,5 @@
 * [4주차 실습 ‐ ESP32 블루투스 통신 및 BLE 방식 데이터 송수신](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/4주차-실습-%E2%80%90-ESP32-블루투스-통신-및-BLE-방식-데이터-송수신)
 
 * [5주차 실습 ‐ ESP32 간단한 웹 서버 및 웹에 대해서](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/5주차-실습-%E2%80%90-ESP32-간단한-웹-서버-및-웹에-대해서)
+
+* [7주차 실습 ‐ ESP32 LED 제어 웹 서버 및 인터넷과 자가서버](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/7%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5-%E2%80%90-ESP32-LED-%EC%A0%9C%EC%96%B4-%EC%9B%B9-%EC%84%9C%EB%B2%84-%EB%B0%8F-%EC%9D%B8%ED%84%B0%EB%84%B7%EA%B3%BC-%EC%9E%90%EA%B0%80%EC%84%9C%EB%B2%84)
