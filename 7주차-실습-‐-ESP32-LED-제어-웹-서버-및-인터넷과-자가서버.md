@@ -43,5 +43,8 @@ https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/58f7162
 
 <img width="275" alt="KakaoTalk_20240423_204211932_06" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/151b646c-5124-494e-afff-4efeabb1c825">
 
-
+# 인터넷과 자가 서버   
+* 공유기 
+* 포트포워딩
+* 사설ip, 공인ip
 
