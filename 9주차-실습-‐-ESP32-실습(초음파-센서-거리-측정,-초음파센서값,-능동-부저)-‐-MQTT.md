@@ -2,6 +2,7 @@
   * ESP32실습
      * 초음파 센서 거리 측정
      * 초음파 센서 값 Publish
+     * 능동 부저 제어  
      * 능동 부저 Subscriber 
   * HTTP
   * MQTT  
@@ -57,7 +58,7 @@
 
 https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/ce8c4ed3-80b7-4a19-b2fa-480548f14879
 
-##  능동 부저 Subscriber 
+##  능동 부저 제어 
 
 먼저 코드입니다.   
 
@@ -67,4 +68,37 @@ https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/ce8c4ed
 
 https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/9d3f45c1-57e9-4c4d-94b9-811ead63a52a
 
+## 능동 부저 Subscriber 
+
+먼저 코드 입니다.  
+
+<img width="500" alt="1번입니다" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/2ead89d9-01aa-41fc-a2f9-04dcf5b71cf3">
+<img width="500" alt="2번입니다" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/3c0a4db5-386a-4dbd-bf28-a797144a961a">
+<img width="350" alt="3번입니다" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/ff2efa22-17ff-48ca-8869-ed1665e42efd">
+
+다시 어플로 돌아온 후.    
+1. Add a new dashboard 를 클릭하여 줍니다.   
+
+<img width="430" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/4d5a2745-4eeb-42a9-8400-6ac950f1527b">.  
+
+2. dashboard 이름을 설정해준 뒤 CREATE를 클릭하여 생성해줍니다.   
+
+
+<img width="393" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/c59fab91-b3ef-4de2-af9c-003ebc4c3c11">.  
+
+3. 생성된 dashboard 에 들어간 뒤 ADD PANEL를 클릭하여 줍니다.   
+
+<img width="390" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/52d07a9b-b0ab-4db1-ba1a-6768aa675ca9">   
+
+4. Panel name, Topic, payload of/off 및 USE icon switch를 클릭 및 설정하여 줍니다.   
+   
+ 
+<img width="398" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/23147553-7f32-43c1-bc5c-f25e27049b10">.  
+
+5. 마지막으로 버튼을 클릭하여 준다면.
+<img width="392" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/6e1fb2cd-6d69-4e54-81d2-eb9c356b8100">
+
+**버튼 클릭시 결과값**.  
+
+<img width="500" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/66cdc9a8-a6b6-4370-9ffb-1a5ef499cc91">
 
