@@ -47,9 +47,16 @@
 
 **결과값**.  
 
-<img width="411" alt="2번째 실습 해야징" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/09aaa275-22fd-48d0-b922-0f2139cc1772">.  
+<img width="411" alt="2번째 실습 해야징" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/09aaa275-22fd-48d0-b922-0f2139cc1772">  
 
 
-<img width="392" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/aeffa14c-6287-4a8e-b7f6-aee4ccb95904">
+<img width="392" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/aeffa14c-6287-4a8e-b7f6-aee4ccb95904">     
+
+> 손을 센서에 감지 시켰을때 센서 값이 바뀌는 것을 확인할수있습니다.   
+
+
+https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/ce8c4ed3-80b7-4a19-b2fa-480548f14879
+
+
 
 
