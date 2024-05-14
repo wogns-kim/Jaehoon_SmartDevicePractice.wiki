@@ -2,10 +2,12 @@
   * ESP32실습
      * 초음파 센서 거리 측정
      * 초음파 센서 값 Publish
+         >  추가 설명
      * 능동 부저 제어  
      * 능동 부저 Subscriber 
+  * MQTT
   * HTTP
-  * MQTT  
+  * IoT(사물인터넷) 무선 통신 프로토콜 
 
 ## 초음파 센서 거리 측정   
 
@@ -58,6 +60,29 @@
 
 https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/ce8c4ed3-80b7-4a19-b2fa-480548f14879
 
+> 추가 설명
+
+1. `WiFiClient` 및 `PubSubClient` 객체:
+   - `WiFiClient`는 ESP32가 Wi-Fi 네트워크에 연결하고 통신할 때 사용하는 클래스입니다.
+   - `PubSubClient`는 MQTT 프로토콜을 사용하여 메시지 브로커와 통신할 때 사용되는 클래스입니다.    
+이는 MQTT 통신이 Wi-Fi를 통해 이루어질 것임을 의미합니다.
+
+2. `reconnect()` 함수:
+   - 이 함수는 MQTT 브로커에 연결을 시도합니다. 연결이 실패하면 주기적으로 다시 시도합니다.
+   - 랜덤한 클라이언트 ID를 생성하여 브로커에 연결합니다. 이 클라이언트 ID는 브로커에 고유한 식별자로 사용됩니다.
+   - 연결에 실패하면 실패 이유를 표시하고, 일정 시간(여기서는 5초) 후에 다시 시도합니다.
+
+3. 센서 값을 읽고 MQTT로 전송하는 부분:
+   - 일정한 간격(여기서는 1초)으로 센서 값을 읽고 MQTT 메시지로 변환하여 브로커에 발행합니다.
+   - 초음파 센서 값을 읽어와 MQTT 메시지로 변환한 후, 지정된 주제("user1/esp32/ultra")로 메시지를 발행합니다.
+
+4. `loop()` 함수의 메시지 전송 부분:
+   - 이 부분은 위의 코드와 동일한 작업을 수행하지만, 더 간단한 형태로 표현되었습니다.
+   - 마찬가지로 시간을 체크하여 일정 간격으로 메시지를 전송하며,    
+초음파 센서 값을 읽어와 MQTT 메시지로 변환하여 브로커에 발행합니다.
+   - 이전과 같이 지정된 주제("user1/esp32/ultra")로 메시지를 발행합니다.
+
+
 ##  능동 부저 제어 
 
 먼저 코드입니다.   
@@ -102,3 +127,26 @@ https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/9d3f45c
 
 <img width="500" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/66cdc9a8-a6b6-4370-9ffb-1a5ef499cc91">
 
+## MQTT.  
+
+<img width="683" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/6b2840ca-cd2a-488d-a070-11620b43f6e1">   
+
+⭐️ **MQTT**    
+
+는 'Message Queuing Telemetry Transport'의 약자로, 경량 메시징 프로토콜로서 IoT 및 M2M 통신에 주로 사용됩니다. 이 프로토콜은 작은 헤더 크기와 최소한의 대역폭을 사용하여 자원 제한적인 환경에서도 효율적으로 동작하며,발행/구독 패턴을 통해 데이터를 효율적으로 분배하고 관리할 수 있습니다.    
+또한 유연한 토픽 구조와 다양한 QoS(Quality of Service) 수준을 제공하여 신뢰성 있는 데이터 전송을 보장합니다.    
+이러한 특징으로 MQTT는 다양한 응용 분야에서 널리 사용되고 있으며, 간편하고 효율적인 데이터 교환을 위한 표준으로 자리 잡고 있습니다.
+
+⭐️ **MQTT-Broker**  
+ 
+MQTT 브로커는 MQTT 프로토콜을 기반으로 동작하는 중앙 집중식 서버입니다. 이 브로커는 MQTT 클라이언트 간의 통신을 중개하고 관리하여 메시지를 수신하고 전달합니다. 발행자(Publisher)가 보낸 메시지는 브로커에게 발행되며, 해당 메시지를 관심 있는 구독자(Subscriber)에게 전달합니다.    
+또한 브로커는 클라이언트의 연결을 관리하고, QoS(Quality of Service) 수준을 조절하여 메시지의 신뢰성을 보장합니다. 이러한 MQTT 브로커는 온라인 서비스나 자체 호스팅된 서버에서 실행될 수 있으며, Eclipse Mosquitto, EMQX, HiveMQ와 같은 다양한 소프트웨어로 제공됩니다.
+
+## HTTP. 
+![1*GQguunre4EAnq6tYwoCfUg](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/3998d7ad-1153-4828-9396-5acb8282ef81)
+  
+⭐️**HTTP**  
+(하이퍼텍스트 전송 프로토콜)는 클라이언트와 서버 간의 통신을 위한 인터넷 프로토콜로, 클라이언트가 웹 브라우저를 통해 서버에 요청(Request)을 보내면 서버는 이에 대한 응답(Response)을 제공하여 웹 페이지, 이미지, 동영상 등의 다양한 리소스를 전송하며, 이를 통해 웹 서비스, 애플리케이션 인터페이스(API), 데이터 전송 등 다양한 용도로 활용됩니다.
+
+⭐️**HTTP & HTTPS 의 차이**  
+HTTP(하이퍼텍스트 전송 프로토콜)는 인터넷에서 데이터를 주고받는 데 사용되는 표준 프로토콜로, 데이터를 평문으로 전송하기 때문에 보안적인 취약점이 있습니다. 반면 HTTPS(하이퍼텍스트 전송 프로토콜 보안)는 HTTP의 보안 버전으로, SSL 또는 TLS 프로토콜을 사용하여 데이터를 암호화하고 안전한 통신을 보장합니다. 이로써 중요한 정보의 안전한 전송을 보장하고, 중간자 공격과 데이터 도난으로부터 사용자를 보호합니다.
