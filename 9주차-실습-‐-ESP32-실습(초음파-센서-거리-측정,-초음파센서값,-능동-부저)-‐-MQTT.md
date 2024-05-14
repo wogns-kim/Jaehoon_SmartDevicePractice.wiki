@@ -57,6 +57,14 @@
 
 https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/ce8c4ed3-80b7-4a19-b2fa-480548f14879
 
+##  능동 부저 Subscriber 
 
+먼저 코드입니다.   
+
+<img width="493" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/ffeba1aa-73b9-4d07-9809-a9d95fffcc52">  
+
+결과값 입니다.
+
+https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/9d3f45c1-57e9-4c4d-94b9-811ead63a52a
 
 
