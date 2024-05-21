@@ -13,3 +13,5 @@
 * [8주차 실습 ‐ ESP32 DH11 온습도 표시 웹 서버 및 외부 접속 웹 서버](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/8주차-실습-%E2%80%90-ESP32-DH11-온습도-표시-웹-서버-및-외부-접속-웹-서버)
 
 * [9주차 실습 ‐ ESP32 실습(초음파 센서 거리 측정, 초음파센서값, 능동 부저) ‐ MQTT](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/9주차-실습-%E2%80%90-ESP32-실습(초음파-센서-거리-측정,-초음파센서값,-능동-부저)-%E2%80%90-MQTT)
+
+* [10주차 실습 ‐ ESP32 실습(빛 감지 센서값 읽기) ‐ FireBase](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/10%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5-%E2%80%90-ESP32-%EC%8B%A4%EC%8A%B5(%EB%B9%9B-%EA%B0%90%EC%A7%80-%EC%84%BC%EC%84%9C%EA%B0%92-%EC%9D%BD%EA%B8%B0)-%E2%80%90-FireBase)
