@@ -91,8 +91,20 @@ Firebase ESP32 Client by Mobizt를 검색하고 설치하여 줍니다.
 
 <img width="470" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/f2e52089-091f-45ff-9869-a1df4239b43b">
 
-결과값 입니다.   
+결과 값입니다.   
 Firebase의 ledState값에 따라 ESP32의 내장 LED가 켜지거나 꺼짐을 확인할 수 있습니다.
 
 https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/1e3d96b9-6552-4af3-aea4-0674991d193b
+
+## 빛 감지 센서값 읽기
+
+코드입니다.
+
+<img width="473" alt="실습2-코드" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/450032e1-f32d-4449-895f-9f436e216c2d">
+
+결과 값입니다.   
+시리얼 모니터를 열고 값을 확인해 보면, 빛 감지 센서를 가렸을 때 값이 변경되는 것을 확인할 수 있습니다.
+
+https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/64b89467-87e8-4254-b884-9423bb2b5cf2
+
 
