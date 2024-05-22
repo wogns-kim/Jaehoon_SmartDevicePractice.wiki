@@ -5,4 +5,72 @@
      * 빛 센서값 데이터 로깅
      * Firebase의 데이터 활용  
      * Firebase 웹 앱 호스팅
-   
+
+# ESP32실습
+## Firebase 프로젝트 만들기
+
+먼저 Firebase 사이트에 들어가 로그인을 해줍니다. 
+  
+<img width="1624" alt="스크린샷 2024-05-22 오전 1 37 42" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/7c4d04bf-93fa-46d0-b438-c0a48a208ff4">
+
+로그인 후 첫 화면에서 프로젝트 만들기를 선택합니다.
+
+![스크린샷 2024-05-22 오전 1 37 51](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/041e563f-5a94-4fd0-a42a-43e757de7acf)
+
+프로젝트 이름은 ESP32-LED로 지정해 주었습니다.
+
+<img width="1624" alt="3" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/54705579-6af7-4954-af0b-e8c4fb12c85b">
+
+이 프로젝트에서 Google 에널리틱스 사용 설정을 해제해줍니다.
+
+<img width="812" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/4c306d36-90a3-407f-a12b-ec224881ad6a">
+
+생성된 화면입니다.
+
+<img width="1624" alt="5" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/d38736ee-fba2-41e5-b665-5c2b97d2e2ec">
+
+왼쪽 빌드에 들어간 뒤 RealTime Database를 클릭하여 줍니다.
+
+<img width="248" alt="6" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/ad5e4dba-60cc-4164-8dff-a2abad8a5027">
+
+다음으로 데이터베이스 만들기를 클릭하여 줍니다.
+
+<img width="1624" alt="7" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/40d6d6c6-67e0-4bef-a98f-13da74acab2e">
+
+데이터베이스 설정에서 데이터베이스 위치는 미국으로 설정해줍니다.
+
+<img width="1624" alt="8" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/660ec66d-50f7-49dc-a1cc-09a97efa228d">
+
+다음으로는 꼭 테스트 모드에서 시작을 클릭하여 줍니다.
+
+<img width="1624" alt="9" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/532e07a7-4103-4621-9b1f-285f6e933720">
+
+데이터베이스의 URL을 확인 및 복사해 둡니다. 
+
+<img width="1624" alt="10" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/6f39c0e2-20b3-4bf5-bea3-08774b7d06f2">
+
+Database의 읽기, 쓰기 규칙을 설정해 줍니다.
+
+<img width="868" alt="스크린샷 2024-05-22 오전 1 57 36" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/5eb7f0f0-961f-4e73-b5b9-63c96ef2ca29">
+
+왼쪽 아래에 있는 >    
+아이콘을 클릭하여 사이드 바를 나타나게 한 뒤 Authentication 섹션으로 이동하여 준 후 시작하기를 눌러줍니다.
+
+<img width="1624" alt="12" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/49e205c3-30c6-4bc2-8d5e-aee2084b8686">
+
+다음으로 익명(Anonymous)방식을 선택하여 줍니다.
+
+<img width="975" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/f9aa2344-6a69-4db5-912c-7e76807ab82d">
+
+사용 설정을 on하여 줍니다.
+
+<img width="1624" alt="스크린샷 2024-05-22 오전 2 02 04" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/db0ce83d-e52a-4ea0-8048-ee543cb5e739">
+
+프로젝트 설정으로 이동 하여줍니다.
+
+<img width="1059" alt="스크린샷 2024-05-22 오전 2 03 04" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/4d7c8760-9625-4a5d-abce-aa32aeb7fd7c">
+
+웹API키를 확인하고 복사해 둡니다.
+
+<img width="709" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/465e7671-91fa-4314-afa1-937ad939eff1">
+
