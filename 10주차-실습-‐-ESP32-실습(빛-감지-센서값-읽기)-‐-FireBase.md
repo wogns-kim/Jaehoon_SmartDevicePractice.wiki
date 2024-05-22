@@ -13,7 +13,6 @@
   
 <img width="1624" alt="스크린샷 2024-05-22 오전 1 37 42" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/7c4d04bf-93fa-46d0-b438-c0a48a208ff4">
 
-
 로그인 후 첫 화면에서 프로젝트 만들기를 선택합니다.
 
 ![스크린샷 2024-05-22 오전 1 37 51](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/041e563f-5a94-4fd0-a42a-43e757de7acf)
@@ -115,4 +114,31 @@ https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/64b8946
 <img width="1023" alt="스크린샷 2024-05-22 오전 4 04 26" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/e3f3b4e1-398f-4dda-abfe-c8078f131a06">
 
 ## Firebase의 데이터 활용
+
+새 프로젝트를 생성 해줍니다.
+
+<img width="721" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/717d4c4d-0ff1-4c24-9ba4-e335ed6cbab7">
+
+웹 앱 아이콘을 선택하여 앱 설정으로 진입합니다.
+
+<img width="726" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/26277aa6-7d3d-4c27-a39f-512014c81141">
+
+앱 이름을 정해 주고 “앱 등록” 버튼을 클릭해 줍니다.
+
+<img width="491" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/8f932779-6982-47c5-a5ba-d6b668ef5f27">
+
+다음으로 <script> 태그 사용을 클릭해 줍니다. 아래에 나타나는 script는 copy한 뒤 나중에 html 파일 작성시 사용합니다.
+
+<img width="868" alt="스크린샷 2024-05-22 오전 4 06 26" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/1ccc63eb-4b83-458f-a0f8-622e4d5e919b">
+
+실습 코드입니다. 
+> 방금 copy 했던 script와 조합하여 수정하여줍니다.
+
+<img width="740" alt="스크린샷 2024-05-22 오후 10 12 26" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/33bf6cf1-2ae9-4210-9e44-ce666101d9cb">
+<img width="648" alt="스크린샷 2024-05-22 오후 10 12 41" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/6a2825b5-a82c-4858-a5ff-14e6955775d4">
+<img width="623" alt="스크린샷 2024-05-22 오후 10 12 51" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/aa78a765-126d-440c-a20c-9d6d67c8c097">
+
+실행 결과 입니다.
+> ESP32에 보내서 Firebase에 저장되는 데이터들이 실시간으로 그래프 그려지는 것을 확인할 수 있습니다.
+<img width="1624" alt="스크린샷 2024-05-22 오전 4 44 08" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/99cd5b3a-8705-43a6-94f6-fb5dbc1cc3ab">
 
