@@ -80,3 +80,15 @@ Database의 읽기, 쓰기 규칙을 설정해 줍니다.
 Firebase ESP32 Client by Mobizt를 검색하고 설치하여 줍니다.   
 (저는 에러가 발생하여 최신버진이 아닌 4.3.10 버전으로 다운로드 해주었습니다.)
 <img width="1079" alt="스크린샷 2024-05-22 오전 2 08 44" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/b17a2e1d-5570-4948-b4b8-cba04289df3d">
+
+실습 코드 1입니다.
+
+<img width="450" alt="1" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/882f4660-5f25-4cad-be8c-1972272cd36e">
+
+<img width="450" alt="2" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/560755d2-958b-4bbe-a03a-5a76de8a696e">
+
+<img width="550" alt="3" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/4bce6844-7276-4b08-bf65-e828ce585c4f">
+
+<img width="470" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/f2e52089-091f-45ff-9869-a1df4239b43b">
+
+
