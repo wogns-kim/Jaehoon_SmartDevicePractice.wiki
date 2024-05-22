@@ -114,3 +114,5 @@ https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/64b8946
 
 <img width="1023" alt="스크린샷 2024-05-22 오전 4 04 26" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/e3f3b4e1-398f-4dda-abfe-c8078f131a06">
 
+## Firebase의 데이터 활용
+
