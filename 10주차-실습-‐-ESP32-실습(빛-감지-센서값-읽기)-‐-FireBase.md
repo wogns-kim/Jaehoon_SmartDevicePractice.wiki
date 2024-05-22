@@ -142,3 +142,5 @@ https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/64b8946
 > ESP32에 보내서 Firebase에 저장되는 데이터들이 실시간으로 그래프 그려지는 것을 확인할 수 있습니다.
 <img width="1624" alt="스크린샷 2024-05-22 오전 4 44 08" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/99cd5b3a-8705-43a6-94f6-fb5dbc1cc3ab">
 
+## Firebase 웹 앱 호스팅
+
