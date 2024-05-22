@@ -13,6 +13,7 @@
   
 <img width="1624" alt="스크린샷 2024-05-22 오전 1 37 42" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/7c4d04bf-93fa-46d0-b438-c0a48a208ff4">
 
+
 로그인 후 첫 화면에서 프로젝트 만들기를 선택합니다.
 
 ![스크린샷 2024-05-22 오전 1 37 51](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/041e563f-5a94-4fd0-a42a-43e757de7acf)
@@ -74,3 +75,8 @@ Database의 읽기, 쓰기 규칙을 설정해 줍니다.
 
 <img width="709" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/465e7671-91fa-4314-afa1-937ad939eff1">
 
+> 라이브러리 설치
+
+Firebase ESP32 Client by Mobizt를 검색하고 설치하여 줍니다.   
+(저는 에러가 발생하여 최신버진이 아닌 4.3.10 버전으로 다운로드 해주었습니다.)
+<img width="1079" alt="스크린샷 2024-05-22 오전 2 08 44" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/b17a2e1d-5570-4948-b4b8-cba04289df3d">
