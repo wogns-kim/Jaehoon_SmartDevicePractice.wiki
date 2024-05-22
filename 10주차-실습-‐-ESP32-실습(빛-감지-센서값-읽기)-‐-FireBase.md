@@ -107,4 +107,10 @@ https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/1e3d96b
 
 https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/64b89467-87e8-4254-b884-9423bb2b5cf2
 
+## 빛 센서값 데이터 로깅
+코드는 실습1과 동일합니다.
+
+결과 값입니다.
+
+<img width="1023" alt="스크린샷 2024-05-22 오전 4 04 26" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/e3f3b4e1-398f-4dda-abfe-c8078f131a06">
 
