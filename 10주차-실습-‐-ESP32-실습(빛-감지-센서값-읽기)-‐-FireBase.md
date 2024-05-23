@@ -144,3 +144,61 @@ https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/64b8946
 
 ## Firebase 웹 앱 호스팅
 
+ 1. firebase ClI설치하기
+
+![KakaoTalk_Photo_2024-05-24-01-29-42 012](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/ebf3b603-bdc0-4f24-b590-223013d3826c)
+
+2. firebase-tools-instant-wine.exe를 실행 해 줍니다.
+
+<img width="400" alt="2" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/c8a71169-edca-4385-b04f-9d2dc166962a">
+
+3. firebase 로그인 메세지가 발생하고 인터넷 브라우저 창이 열리며 로그인 실행할 수 있게 됩니다.   
+로그인이 완료되면, Firebase 프롬프트를 사용할 수 있게 된다.
+
+<img width="734" alt="3" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/335e12da-4dc1-4b55-9a98-77e441081bc8">
+
+4. 실행 파일을 프로젝트 폴더로 복사하여 실행하거나    
+아래 명령어를 실행하여 Working Directory를 설정합니다.
+
+① cd: 현재 폴더 확인하거나 지정한 폴더로 이동
+
+② d: d:\ 드라이브로 이동
+
+③ mkdir project: 현재 폴더에 project폴더 만들기
+
+④ cd project: project폴더로 이동
+
+⑤ cd: 현재 폴더 확인 “d:\project”
+
+<img width="734" alt="4" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/ce348247-f668-4684-8918-5f48baa2445a">
+
+5. firebase projects:list 명령어를 사용하여 Firebase 프로젝트 리스트를 확인합니다.
+
+<img width="734" alt="KakaoTalk_Photo_2024-05-24-01-29-41 002" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/87022457-97e1-416b-8bb2-c121edb1a367">
+
+6. firbase init  명령어를 실행하여 프로젝트 및 hosting 설정을 진행합니다.
+
+<img width="734" alt="KakaoTalk_Photo_2024-05-24-01-29-41 004" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/a4d63742-b69a-4619-9c95-410a0ad636a7">
+
+7. firebase 프로젝트 초기화.  
+ 1. “Use an existing project”를 선택합니다.   
+ 2. 화살표 키로 “ESP32-LIGHT-SENSOR”를 선택 후 엔터를 칩니다.   
+ 3. 호스팅 설정은 기본값을 사용할 예정이므로 다음 질문에 모두 엔터를 쳐 종료합니다.   
+What do you want to use as your public directory? (public) <엔터>.  
+Configure as a single-page app (rewrite all urls to /index.html)? (y/N) <엔터>.  
+Set up automatic builds and deploys with GitHub? (y/N) <엔터>
+
+<img width="734" alt="KakaoTalk_Photo_2024-05-24-01-29-42 007" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/d05d95eb-c970-4453-86b6-a22faf919e53">
+
+8. 챕터 7.4.2.에서 작성한 index.html을 d:\project\public 폴더로 복사합니다.  
+
+<img width="610" alt="KakaoTalk_Photo_2024-05-24-01-29-42 006" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/dd208ceb-73cc-490c-a21a-8b7f2b983039">   
+
+9. Firebase deploy 명령어를 사용하여 웹 앱 호스팅을 시작합니다.   
+
+<img width="734" alt="KakaoTalk_Photo_2024-05-24-01-29-42 008" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/a4685431-a4c0-4b7e-9105-ec1c625f6f4c">
+
+10. CLI화면에 표시된 Hosting URL을 브라우저에 입력해 주면 세계 어디서나 ESP32에서 보내는 빛 센서 값
+을 모니터링할 수 있습니다.
+
+<img width="1280" alt="KakaoTalk_Photo_2024-05-24-01-29-42 011" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/1cc7bca6-0112-4dea-9ae0-0309d6d8a4d6">
