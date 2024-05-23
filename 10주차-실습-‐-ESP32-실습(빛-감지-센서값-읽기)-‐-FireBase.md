@@ -1,10 +1,27 @@
 * 목차
+  * Firebase
+  * Serial Plotter 
   * ESP32실습
      * Firebase 프로젝트 만들기
      * 빛 감지 센서값 읽기
      * 빛 센서값 데이터 로깅
      * Firebase의 데이터 활용  
      * Firebase 웹 앱 호스팅
+
+# Firebase에 대하여
+
+![image](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/586b77a7-770c-439e-9a7f-38b824c6c022)
+
+
+Firebase는 Google이 제공하는 애플리케이션 개발 플랫폼으로, 실시간 데이터베이스, 인증, 호스팅, 푸시 알림 등 다양한 클라우드 서비스를 통합적으로 제공합니다.   
+ 이를 통해 개발자는 서버 관리 없이도 빠르고 효율적으로 애플리케이션을 개발하고 배포할 수 있습니다.
+
+# Serial Plotter 
+
+"Serial Plotter"는 일반적으로 Arduino IDE(Integrated Development Environment)에서 제공하는 도구로,    
+시리얼 데이터를 그래픽으로 실시간 시각화할 수 있게 해줍니다.   
+이 도구를 사용하면 센서 값이나 기타 데이터를 그래프로 쉽게 확인할 수 있습니다.    
+다음은 Serial Plotter에 대한 설명입니다:
 
 # ESP32실습
 ## Firebase 프로젝트 만들기
@@ -181,9 +198,9 @@ https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/64b8946
 <img width="734" alt="KakaoTalk_Photo_2024-05-24-01-29-41 004" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/a4d63742-b69a-4619-9c95-410a0ad636a7">
 
 7. firebase 프로젝트 초기화.  
- 1. “Use an existing project”를 선택합니다.   
- 2. 화살표 키로 “ESP32-LIGHT-SENSOR”를 선택 후 엔터를 칩니다.   
- 3. 호스팅 설정은 기본값을 사용할 예정이므로 다음 질문에 모두 엔터를 쳐 종료합니다.   
+ ① “Use an existing project”를 선택합니다.   
+ ②  화살표 키로 “ESP32-LIGHT-SENSOR”를 선택 후 엔터를 칩니다.   
+ ③  호스팅 설정은 기본값을 사용할 예정이므로 다음 질문에 모두 엔터를 쳐 종료합니다.   
 What do you want to use as your public directory? (public) <엔터>.  
 Configure as a single-page app (rewrite all urls to /index.html)? (y/N) <엔터>.  
 Set up automatic builds and deploys with GitHub? (y/N) <엔터>
