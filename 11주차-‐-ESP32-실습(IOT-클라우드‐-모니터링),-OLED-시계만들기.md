@@ -64,5 +64,11 @@ Network” 섹션에서 “Configure”버튼을 클릭합니다.
 
 <img width="608" alt="스크린샷 2024-05-28 오후 8 44 18" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/338a6fcd-8f70-430f-a513-fe1a84c99944">
 
+USB 포트를 통해 스케치를 업로드하려면 Create Agent가 필요합니다.
+스케치 탭에 진입했을 때 아래 메시지 창이 뜬다면 Create Agent가 설치되어 있지 않은 것입니다.]
+“Learn More”를 누르면 download 링크를 확인할 수 있습니다
+
+<img width="1103" alt="스크린샷 2024-05-28 오후 8 46 41" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/aa0d6747-14e0-43f4-9c6b-cfb657a44a89">
+
 
 
