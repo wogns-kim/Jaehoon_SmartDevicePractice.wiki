@@ -51,3 +51,18 @@ Device의 이름을 정하고 다음으로 진행합니다.
 
 <img width="605" alt="스크린샷 2024-05-28 오후 8 27 35" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/eea9f883-8471-4e13-ba61-b72c58817a17">
 
+Network” 섹션에서 “Configure”버튼을 클릭합니다.   
+(다음화면에서 ->네트워크 이름, 네트워크 암호 및 “Security Key”를 입력한 뒤 완료 되면 저장하여 줍니다.)
+
+<img width="876" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/5720965b-f1af-4cc8-a13a-4b5e73782890">
+
+“Sketch” 탭에서는 자동으로 생성된 스케치 파일을 볼 수 있습니다
+
+<img width="1426" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/7b372e91-f797-4c78-9c3b-4b126b54caf8">
+
+다음으로는 loop() 함수에 아래 코드를 작성하여 줍니다.   
+
+<img width="608" alt="스크린샷 2024-05-28 오후 8 44 18" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/338a6fcd-8f70-430f-a513-fe1a84c99944">
+
+
+
