@@ -1,6 +1,6 @@
 * 목차
-  * Firebase
-  * Serial Plotter 
+  * Firebase vs AWS
+  * NTP (Network TimeProtocol) 서버
   * ESP32실습
      * Firebase를 이용한 데이터 저장 및 활용
      * OLED 디스플레이 문자 출력
