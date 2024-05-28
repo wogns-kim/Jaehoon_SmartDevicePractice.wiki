@@ -70,5 +70,30 @@ USB 포트를 통해 스케치를 업로드하려면 Create Agent가 필요합�
 
 <img width="1103" alt="스크린샷 2024-05-28 오후 8 46 41" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/aa0d6747-14e0-43f4-9c6b-cfb657a44a89">
 
+Learn More 를 클릭시 나오는 화면 입니다.   
+
+(Arduino Create agent installation page 클릭하여 다운로드 해줍니다.)
+<img width="896" alt="스크린샷 2024-05-28 오후 10 41 50" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/9c259110-b318-4b97-b9fc-ab83d378e680">
+
+Arduino Cloud 홈페이지에서 Dashboard 메뉴를 클릭하여 대시보드에 엑세스할 수 있습니다.
+
+<img width="1010" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/dd03db3a-1dfa-44be-814c-9f089cf73f4e">
+
+switch 위젯을 선택 한 뒤 Link Variable 버튼을 클릭해 줍니다.    
+Esp32와 변수(led_state)를 선택하여 위젯에 연결해 줍니다.
+
+<img width="976" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/e7ced3db-0b8e-4acc-9d92-0e6efcfbe2cb">
+
+<img width="1345" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/42f66406-580c-4a6c-b54d-bfeca8e0c77d">
+
+temperature를 모니터링할 Chart 위젯을 추가하여 줍니다.
+
+<img width="804" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/834158bf-581e-4689-a70d-75ffe44051ae">
+
+스위치를 작동하여 불빛을 키고 끄는 모습을 확인하실수 있습니다.
+
+
+https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/5429c0b3-86d1-47ad-8d7b-a997ca6ad013
+
 
 
