@@ -1,1 +1,53 @@
-..
+* 목차
+  * Firebase
+  * Serial Plotter 
+  * ESP32실습
+     * OLED 디스플레이 문자 출력
+     * 빛 감지 센서값 읽기
+     * 빛 센서값 데이터 로깅
+     * Firebase의 데이터 활용  
+     * Firebase 웹 앱 호스팅
+
+* ESP32실습
+## OLED 디스플레이 문자 출력
+
+[https://cloud.arduino.cc/](https://cloud.arduino.cc/)에 login 한 후에 오른쪽 상단의 메뉴를 통해 Cloud 사이트로 이동하여 줍니다.
+<img width="700" alt="아두이노과제1" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/1a011f28-c9a4-4321-a299-25b00d3425c7">
+
+Thing tab 에서 "CREATE THING" 버튼을 클릭합니다.
+
+<img width="1281" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/9fda4083-fcb5-445f-9c47-beb77caaed03">
+
+프로젝트의 이름을 입력합니다. 그리고 “ADD VARIABLE” 버튼을 클릭합니다. (저는 start로 지어줬습니다.)
+
+<img width="1297" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/f9208949-8146-448b-b2fc-3c64ac5eaabd">
+
+LED 상태를 제어하기 위한 led_state 변수 추가합니다.
+
+<img width="832" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/ab227070-f10f-4bf6-9b36-d6f1041f66a7">
+
+온습도 센서를 모니터링하기 위한 temperature변수 추가합니다.
+
+<img width="636" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/52e30b76-ac0e-4145-8223-1019d01bca1e">
+
+“Associated Device” 섹션에서 “Select Device” 버튼을 클릭합니다.
+
+<img width="923" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/7dd9da35-3ec2-429c-8564-35ef11d08b51">
+
+“SET UP NEW DEVICE”를 선택한 뒤, “Set up a 3rd Party device”를 클릭합니다.
+
+<img width="646" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/98578018-bb28-4805-a2e3-f0afd6de122e">
+
+<img width="601" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/5de09206-e8eb-40d2-9cc4-11d166055783">
+
+ESP32를 선택하고 드롭다운 메뉴에서 “DOIT ESP32 DEVKIT V1”을 선택합니다.
+Device의 이름을 정하고 다음으로 진행합니다.
+
+<img width="804" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/19d6642d-d6bb-4cc9-89cf-8146759b69ef">
+
+<img width="644" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/a01af4ba-a1d0-4068-a4d7-f1c940ee9dd1">
+
+“Device ID”와 “Security Key”를 받게 됩니다. “Security Key”는 이 화면에서만 조회할 수 있으므로 꼭 메모해 두도록 합시다!
+
+<img width="605" alt="스크린샷 2024-05-28 오후 8 27 35" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/eea9f883-8471-4e13-ba61-b72c58817a17">
+
