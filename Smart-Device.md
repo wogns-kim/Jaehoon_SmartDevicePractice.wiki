@@ -16,4 +16,4 @@
 
 * [10주차 실습 ‐ ESP32 실습(빛 감지 센서값 읽기) ‐ FireBase](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/10%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5-%E2%80%90-ESP32-%EC%8B%A4%EC%8A%B5(%EB%B9%9B-%EA%B0%90%EC%A7%80-%EC%84%BC%EC%84%9C%EA%B0%92-%EC%9D%BD%EA%B8%B0)-%E2%80%90-FireBase)
 
-[11주차 ‐ ESP32 실습(IOT 클라우드‐ 모니터링), OLED 시계만들기](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/11주차-%E2%80%90-ESP32-실습(IOT-클라우드%E2%80%90-모니터링),-OLED-시계만들기)
+* [11주차 ‐ ESP32 실습(IOT 클라우드‐ 모니터링), OLED 시계만들기](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/11주차-%E2%80%90-ESP32-실습(IOT-클라우드%E2%80%90-모니터링),-OLED-시계만들기)
