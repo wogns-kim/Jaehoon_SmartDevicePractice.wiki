@@ -5,6 +5,7 @@
      * Firebase를 이용한 데이터 저장 및 활용
      * OLED 디스플레이 문자 출력
      * NTP 서버로 시간 정보 얻기
+  * 결론 
 
 # ⭐️Firebase vs AWS
 ### Firebase와 AWS 비교
@@ -198,5 +199,8 @@ OLED 디스플레이를 위한 코드 입니다.
 실행 결과값 입니다.
 
 ![KakaoTalk_Photo_2024-05-28-23-02-49 003](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/929a67fc-b9ba-4acf-a4f9-2dc041d6c90f)
+
+# 리뷰
+실습했던 것 중에 가장 재밌던 실습이었으며 직관적으로 보이는 led display가 흥미를 더 이끌어준 것 같습니다. 이번 실습을 통해서 아두이노의 잠재력에 대해 더 알 수 있었던 것 같으며 Firebase와 aws에 대해 더 지식을 쌓은 것 같습니다.
 
 
