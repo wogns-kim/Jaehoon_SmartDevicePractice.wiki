@@ -2,14 +2,12 @@
   * Firebase
   * Serial Plotter 
   * ESP32실습
+     * Firebase를 이용한 데이터 저장 및 활용
      * OLED 디스플레이 문자 출력
-     * 빛 감지 센서값 읽기
-     * 빛 센서값 데이터 로깅
-     * Firebase의 데이터 활용  
-     * Firebase 웹 앱 호스팅
+     * NTP 서버로 시간 정보 얻기
 
 * ESP32실습
-## OLED 디스플레이 문자 출력
+## Firebase를 이용한 데이터 저장 및 활용
 
 [https://cloud.arduino.cc/](https://cloud.arduino.cc/)에 login 한 후에 오른쪽 상단의 메뉴를 통해 Cloud 사이트로 이동하여 줍니다.
 <img width="700" alt="아두이노과제1" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/1a011f28-c9a4-4321-a299-25b00d3425c7">
@@ -92,8 +90,39 @@ temperature를 모니터링할 Chart 위젯을 추가하여 줍니다.
 
 스위치를 작동하여 불빛을 키고 끄는 모습을 확인하실수 있습니다.
 
-
 https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/5429c0b3-86d1-47ad-8d7b-a997ca6ad013
 
+##  NTP 서버로 시간 정보 얻기
+
+Adafruit_SSD1306 라이브러리와.  
+Adafruit_GFX 라이브러리 두 가지 라이브러리를 설치하여 줍니다.
+
+<img width="360" alt="스크린샷 2024-05-28 오전 3 01 07" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/7c33f653-b046-4457-9229-cb4f81fa17ce">
+
+OLED 디스플레이를 위한 코드 입니다.
+<img width="574" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/797ec340-b43e-42a8-a46b-e4275aff7172">
+
+<img width="472" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/cb64e4d1-f61f-4435-8b84-079b11700b90">
+
+실행 결과값 입니다.
+
+![KakaoTalk_Photo_2024-05-28-23-02-49 001](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/12cc8d41-56e2-4198-8d64-da4b1876aa8f)
+
+
+## NTP 서버로 시간 정보 얻기
+
+코드입니다.
+
+<img width="938" alt="스크린샷 2024-05-28 오후 11 07 14" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/7aa0f79b-195b-4d05-9043-9f761e277dd3">
+
+<img width="878" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/56f2bfd9-83bd-484c-91d2-53095c185a12">
+
+<img width="903" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/82877b01-c170-4c5f-9313-7b8ab8d43df8">
+
+
+
+실행 결과값 입니다.
+
+![KakaoTalk_Photo_2024-05-28-23-02-49 003](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/929a67fc-b9ba-4acf-a4f9-2dc041d6c90f)
 
 
