@@ -73,21 +73,28 @@ Arduino에 들어가서 오른쪽 표시된 곳을 클릭 후 새파일을 만�
 
 <img width="1624" alt="스크린샷 2024-05-29 오후 4 28 05" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/6cd0836b-b536-4599-bb08-75a64bfbcf61">
 
-아래는 코드입니다.
+아래는 코드입니다.   
 
-<img width="566" alt="스크린샷 2024-05-30 오전 1 01 39" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/91a1b042-c885-48b3-9cd6-e7bab31860cc">
+<img width="566" alt="스크린샷 2024-05-30 오전 1 01 39" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/91a1b042-c885-48b3-9cd6-e7bab31860cc">.  
+
 <img width="455" alt="스크린샷 2024-05-30 오전 1 02 06" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/aef0b679-9868-41ca-b6af-419221e227ff">
 
 코드를 업로드하고 Display를 확인하시면 결과값을 확인할 수 있습니다. 
-![KakaoTalk_Photo_2024-05-30-01-03-49 003](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/cff689b4-6253-49a9-9c97-5cc40e210a2d)
+
+<img width="587" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/f41e538b-f191-4198-8322-2cd871073229">
+
 
 ## OLED display에 미세먼지 상태 표시
 
 먼저 코드입니다.
+
 <img width="797" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/100f0057-4641-4473-90da-120ff16e2671">
 <img width="508" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/a0a00656-350d-4239-9852-18145fa82e3c">
 <img width="570" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/b9d8a39e-7465-4382-b81f-1f06e66e1e31">
 <img width="610" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/61b1f534-fb6c-4091-a029-7bb09c614510">
 <img width="464" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/6c80308f-d4b3-4baa-9bdb-1a17d5040063">
 
+코드를 업로드하고 Display를 확인하시면 결과값을 확인할 수 있습니다.
+
+<img width="613" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/c3d27058-ee9f-4963-a4d3-f273b26be9f8">
 
