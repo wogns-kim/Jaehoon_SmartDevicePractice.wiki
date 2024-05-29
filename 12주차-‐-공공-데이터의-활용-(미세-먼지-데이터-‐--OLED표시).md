@@ -62,3 +62,26 @@ OLED LCD size가 128×32이므로 아이콘은 32×32로 준비합니다.
 ![화면 캡처 2024-05-29 144440](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/8b22059a-a7d7-4f1c-a395-b53b0b8b2767)
 
 ![화면 캡처 2024-05-29 144807](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/41e081cf-8b69-40a9-860d-4f37e5c2ac8b)
+
+사진을 넣고 Generate code 를 클릭 후 코드를 입력하여 줍니다.
+
+<img width="1017" alt="스크린샷 2024-05-30 오전 12 52 12" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/f70f94a3-5634-4f28-ba64-61f1a947707f">
+
+Arduino에 들어가서 오른쪽 표시된 곳을 클릭 후 새파일을 만든 뒤.  
+ images.h로 파일을 이어준 뒤 코드를 넣어줍니다,
+
+<img width="1331" alt="스크린샷 2024-05-30 오전 12 56 25" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/3dca43e8-e481-4853-9a40-d7637a6469b5">
+
+<img width="715" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/d2ced017-e310-40af-9c7b-f755e3f4b245">
+
+<img width="1624" alt="스크린샷 2024-05-29 오후 4 28 05" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/6cd0836b-b536-4599-bb08-75a64bfbcf61">
+
+아래는 코드입니다.
+
+<img width="566" alt="스크린샷 2024-05-30 오전 1 01 39" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/91a1b042-c885-48b3-9cd6-e7bab31860cc">
+<img width="455" alt="스크린샷 2024-05-30 오전 1 02 06" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/aef0b679-9868-41ca-b6af-419221e227ff">
+
+코드를 업로드하고 Display를 확인하시면 결과값을 확인할 수 있습니다. 
+![KakaoTalk_Photo_2024-05-30-01-03-49 003](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/cff689b4-6253-49a9-9c97-5cc40e210a2d)
+
+
