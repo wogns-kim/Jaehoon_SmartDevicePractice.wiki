@@ -60,3 +60,5 @@ OLED LCD size가 128×32이므로 아이콘은 32×32로 준비합니다.
 [이미지 변환 사이트](https://javl.github.io/image2cpp/)
 
 ![화면 캡처 2024-05-29 144440](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/8b22059a-a7d7-4f1c-a395-b53b0b8b2767)
+
+![화면 캡처 2024-05-29 144807](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/41e081cf-8b69-40a9-860d-4f37e5c2ac8b)
