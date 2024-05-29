@@ -43,3 +43,15 @@
 이 챕터에서는 <pm10Value, dataTime, pm10Grade>를 활용할 예정입니다.
 
 ![화면 캡처 2024-05-29 142509](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/dfc2ee36-0abe-4e37-97a3-ee562a6e1b74)
+
+미세먼지 데이터의 단계는 좋음, 보통, 나쁨, 매우 나쁨 4개의 등급이 있습니다.   
+이러한 등급을 이미지로 OLED에 나타내 보겠습니다.
+
+![image](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/b040465e-bfae-4f6c-b6bf-d364f305c8c0)
+
+OLED LCD size가 128×32이므로 아이콘은 32×32로 준비합니다.   
+각각의 파일로 저장해 둡니다.
+
+![화면 캡처 2024-05-29 143553](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/d4972d47-d0c7-4a32-a0ae-c5f6edb56883)
+
+[이미지에 대한 출처 Link](https://www.flaticon.com/kr/packs/cute-emoticon-expression?word=%ED%91%9C%EC%A0%95)
