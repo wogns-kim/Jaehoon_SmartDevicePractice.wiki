@@ -183,9 +183,6 @@ OLED 디스플레이를 위한 코드 입니다.
 
 ![KakaoTalk_Photo_2024-05-28-23-02-49 001](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/12cc8d41-56e2-4198-8d64-da4b1876aa8f)
 
-
-## NTP 서버로 시간 정보 얻기
-
 코드입니다.
 
 <img width="938" alt="스크린샷 2024-05-28 오후 11 07 14" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/7aa0f79b-195b-4d05-9043-9f761e277dd3">
