@@ -1,10 +1,7 @@
 * 목차
   * ESP32실습
      * 미세 먼지 데이터를 받아 OLED 표시
-     * 빛 감지 센서값 읽기
-     * 빛 센서값 데이터 로깅
-     * Firebase의 데이터 활용  
-     * Firebase 웹 앱 호스팅
+     * OLED display에 미세먼지 상태 표시
 
 # ESP32실습
 ## ⭐️ 미세 먼지 데이터를 받아 OLED 표시
@@ -83,5 +80,14 @@ Arduino에 들어가서 오른쪽 표시된 곳을 클릭 후 새파일을 만�
 
 코드를 업로드하고 Display를 확인하시면 결과값을 확인할 수 있습니다. 
 ![KakaoTalk_Photo_2024-05-30-01-03-49 003](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/cff689b4-6253-49a9-9c97-5cc40e210a2d)
+
+## OLED display에 미세먼지 상태 표시
+
+먼저 코드입니다.
+<img width="797" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/100f0057-4641-4473-90da-120ff16e2671">
+<img width="508" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/a0a00656-350d-4239-9852-18145fa82e3c">
+<img width="570" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/b9d8a39e-7465-4382-b81f-1f06e66e1e31">
+<img width="610" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/61b1f534-fb6c-4091-a029-7bb09c614510">
+<img width="464" alt="image" src="https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/assets/84609921/6c80308f-d4b3-4baa-9bdb-1a17d5040063">
 
 
