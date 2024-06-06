@@ -19,3 +19,5 @@
 * [11주차 ‐ ESP32 실습(IOT 클라우드‐ 모니터링), OLED 시계만들기](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/11주차-%E2%80%90-ESP32-실습(IOT-클라우드%E2%80%90-모니터링),-OLED-시계만들기)
 
 * [12주차 ‐ 공공 데이터의 활용 (미세 먼지 데이터 ‐ OLED표시)](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/12주차-%E2%80%90-공공-데이터의-활용-(미세-먼지-데이터-%E2%80%90--OLED표시))
+
+* [13주차 ‐ 공공 데이터의 활용 (미세 먼지 데이터 ‐ OLED표시)](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/13%EC%A3%BC%EC%B0%A8-%E2%80%90-%EA%B3%B5%EA%B3%B5-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%9D%98-%ED%99%9C%EC%9A%A9-(%EB%AF%B8%EC%84%B8-%EB%A8%BC%EC%A7%80-%EB%8D%B0%EC%9D%B4%ED%84%B0-%E2%80%90-OLED%ED%91%9C%EC%8B%9C))
