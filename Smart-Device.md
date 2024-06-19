@@ -21,3 +21,5 @@
 * [12주차 ‐ 공공 데이터의 활용 (미세 먼지 데이터 ‐ OLED표시)](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/12주차-%E2%80%90-공공-데이터의-활용-(미세-먼지-데이터-%E2%80%90--OLED표시))
 
 * [13주차 ‐ 카카오톡_토양센서값 전송](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/13%EC%A3%BC%EC%B0%A8-%E2%80%90-%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%86%A1_%ED%86%A0%EC%96%91%EC%84%BC%EC%84%9C%EA%B0%92-%EC%A0%84%EC%86%A1)
+
+* [14주차 실습 ‐ Arduinojson라이브러리 활용](https://github.com/wogns-kim/Jaehoon_SmartDevicePractice/wiki/14주차-실습-%E2%80%90-Arduinojson라이브러리-활용)
